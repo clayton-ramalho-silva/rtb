@@ -16,7 +16,7 @@ class ContactController extends Controller
 
         // 2. Envia o e-mail (troque 'seuemail@dominio.com' pelo seu e-mail real)
         try {
-            Mail::to('seuemail@dominio.com')->send(new ContactMail($data));
+            Mail::to('contato@rtbsustentavel.com.br')->send(new ContactMail($data));
         } catch (\Exception $e) {
             // Se falhar, retorna erro 500 para o JS capturar
             return response()->json(['message' => 'Falha ao enviar e-mail.'], 500);

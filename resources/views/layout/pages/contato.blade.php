@@ -62,7 +62,7 @@
                                 </div>
                                 <div>
                                     <p class="font-label-md text-label-md text-secondary uppercase tracking-wider mb-1">Localização</p>
-                                    <p class="font-body-md text-body-md text-on-surface">Base Operacional Principal<br>Salvador, BA - Brasil</p>
+                                    <p class="font-body-md text-body-md text-on-surface">Rua Vila dos Rodoviarios, SN<br>Bairro: Santo Antônio<br>Camaçari, BA - Brasil</p>
                                 </div>
                             </div>
                         </div>
