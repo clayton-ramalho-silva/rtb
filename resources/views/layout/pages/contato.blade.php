@@ -146,7 +146,7 @@
                 <div class="col-span-12 mt-section-padding">
                     <div class="w-full h-[400px] rounded-xl overflow-hidden border border-surface-container-highest bg-surface-container-low relative">
                         <!-- IMPORTANTE: Substitua YOUR_API_KEY por sua chave com restrição de domínio -->
-                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d248902.312693357!2d-38.58500687498104!3d-12.901378709021058!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x716112050422ebd%3A0xf71c84369573db9d!2sSalvador%2C%20BA!5e0!3m2!1spt-BR!2sbr!4v1786124490617!5m2!1spt-BR!2sbr" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d973.0848616507071!2d-38.350146158678406!3d-12.6912538!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1spt-BR!2sbr!4v1786127388558!5m2!1spt-BR!2sbr" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
                         <div class="absolute inset-0 bg-gradient-to-t from-background/40 to-transparent pointer-events-none" aria-hidden="true"></div>
                         <div class="absolute bottom-8 left-8 bg-surface p-4 rounded shadow-sm border border-outline-variant flex items-center gap-4">
                             <div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-surface" aria-hidden="true">
